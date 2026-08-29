@@ -1,4 +1,4 @@
-# Schedula Ã¢â‚¬â€ Frontend Internship Starter
+# Schedula, Frontend Internship Starter
 
 Schedula is a practical Next.js starter for doctor appointment booking and clinic operations. It gives interns a small, typed codebase with a real UI, predictable data boundaries, and a contribution workflow that scales beyond a demo.
 
