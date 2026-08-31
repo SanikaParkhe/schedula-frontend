@@ -5,6 +5,8 @@ export type Specialty =
     | "Pediatrics"
     | "Orthopedics";
 
+export type Gender = "male" | "female" | "other" | "prefer_not_to_say";
+
 export interface Doctor {
     id: string;
     name: string;
@@ -17,6 +19,15 @@ export interface Doctor {
     avatarInitials: string;
     bio: string;
     languages: string[];
-    consultationFee: number; // USD
+    consultationFee: number; // INR
     nextAvailable: string | null; // ISO date string or null
+    // Extended fields (optional for backward-compat with seed data)
+    qualification?: string;
+    licenseNumber?: string;
+    phone?: string;
+    email?: string;
+    address?: string;
+    gender?: Gender;
+    dob?: string; // YYYY-MM-DD
+    createdAt?: string; // ISO timestamp
 }
